@@ -1,0 +1,4 @@
+addedSeconds = 4
+# The amount that stew and soup may stack to. Default: 8
+added_seconds = 4.0
+

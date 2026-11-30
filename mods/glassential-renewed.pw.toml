@@ -1,0 +1,13 @@
+name = "Glassential Renewed"
+filename = "Glassential-renewed-1.20.1-3.4.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kc9FSsYx/versions/OUSroj0z/Glassential-renewed-1.20.1-3.4.5.jar"
+hash-format = "sha512"
+hash = "860bbbe323170489be7a8e0138c966c70d02ede945e48d1726a093abb64c4657890d6861c8e2625e51a9ad05840ecf4b672a0fa1d81522913982f1460c702a6c"
+
+[update]
+[update.modrinth]
+mod-id = "kc9FSsYx"
+version = "OUSroj0z"

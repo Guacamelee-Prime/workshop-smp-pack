@@ -1,0 +1,13 @@
+name = "Create: Sound of Steam"
+filename = "pipeorgans-0.9.1+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yGttHo06/versions/jqGHLZO3/pipeorgans-0.9.1%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "3baea6588e54a335ae9ab9002418db6fd7e2679ef6c5555f28cbe2a7af1b03f04798cce7dfa53bfc7030b37903b2def3826fac1f7384fe92ead8b3e9d2eed067"
+
+[update]
+[update.modrinth]
+mod-id = "yGttHo06"
+version = "jqGHLZO3"

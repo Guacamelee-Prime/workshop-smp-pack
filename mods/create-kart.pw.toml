@@ -1,0 +1,13 @@
+name = "Create Kart"
+filename = "create_kart-3.1.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uIWvOIUD/versions/KcFNFYOc/create_kart-3.1.0-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "10df6fc16edf85f61460b04f268ba556dfbb8c958a62e933a2fc4d0805154ef3ef603e2fd055895af9fffe5c48f3772025cabb23fb1ceb7b1a70a3696853c303"
+
+[update]
+[update.modrinth]
+mod-id = "uIWvOIUD"
+version = "KcFNFYOc"

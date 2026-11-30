@@ -1,0 +1,13 @@
+name = "Mixin Booster - ðŸ¦€ SpðŸ§½nge Mixin Ultimate âš¡ Exterminator â˜ ï¸ MK2 ++ (strong effect) ðŸ¦€"
+filename = "mixin-booster-0.1.3+1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bxn6Iwdo/versions/rOaAYvPZ/mixin-booster-0.1.3%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "a484796dcdb4b5c5bf1859641cf44ba0a19d47fe840cb75a8c83d3ff9ddecb1a2b2be776f85eead839f08a863acc711d8c4049a9499920adf6a72b7b23ab6d5d"
+
+[update]
+[update.modrinth]
+mod-id = "bxn6Iwdo"
+version = "rOaAYvPZ"

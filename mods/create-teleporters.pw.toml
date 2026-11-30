@@ -1,0 +1,13 @@
+name = "Create : Teleporters"
+filename = "createteleporters-3.0.1b-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9mtJ8MHP/versions/Auu0IZvz/createteleporters-3.0.1b-1.20.1.jar"
+hash-format = "sha512"
+hash = "d6de57743e3fe4237ba80b9307c2c9a7ae3ca0a663eabd22dfebd1842501d13435b47c1371c5b1ec7770425f3cfcba0fa6a981125b75d5e0b76c8afc66b86dcd"
+
+[update]
+[update.modrinth]
+mod-id = "9mtJ8MHP"
+version = "Auu0IZvz"

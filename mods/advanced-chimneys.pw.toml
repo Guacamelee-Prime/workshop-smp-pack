@@ -1,0 +1,13 @@
+name = "Advanced Chimneys"
+filename = "AdChimneys-1.20.1-10.1.35.0-build.2380.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/r2rWUhnP/versions/cbTISzb8/AdChimneys-1.20.1-10.1.35.0-build.2380.jar"
+hash-format = "sha512"
+hash = "5bfcfb31c1fc34d6ba78b80f9e93cc99aaef18b2781b8d1b55bead7bdf2e45b4544b23c67743e947d00e8eda862138e237c444d07216ce4dd0831d47c966e24f"
+
+[update]
+[update.modrinth]
+mod-id = "r2rWUhnP"
+version = "cbTISzb8"

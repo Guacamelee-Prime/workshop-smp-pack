@@ -1,0 +1,13 @@
+name = "OpenBlocks Elevator"
+filename = "elevatorid-1.20.1-1.9.2-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hi2dSXTu/versions/4cGzS2MW/elevatorid-1.20.1-1.9.2-forge.jar"
+hash-format = "sha512"
+hash = "26638422437c7e96ff3bacefed98aebba88971320f1c00c96b88921f6558b6d7fdda416257ea5a271ad219005f25f40e319aa6bb8b9deb290c213680513a5461"
+
+[update]
+[update.modrinth]
+mod-id = "hi2dSXTu"
+version = "4cGzS2MW"

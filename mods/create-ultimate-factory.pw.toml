@@ -1,0 +1,13 @@
+name = "Create: Ultimate Factory"
+filename = "create_ultimate_factory-2.2.4-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/N9QToVpw/versions/PYJJQvb8/create_ultimate_factory-2.2.4-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "07c666890a24648a3e1404e6b9bfe9ab20c64172ab0d15dee024315f777725bc3502858be3a02b9c615698709d333a613528ca73be0176be22e4b714c8374b85"
+
+[update]
+[update.modrinth]
+mod-id = "N9QToVpw"
+version = "PYJJQvb8"

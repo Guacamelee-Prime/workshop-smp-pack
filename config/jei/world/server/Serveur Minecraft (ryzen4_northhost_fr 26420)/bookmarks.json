@@ -1,0 +1,16 @@
+[
+  {"version":1},
+  {"type":"recipe","value":"minecraft:crafting#create:crafting/appliances/copper_backtank#item_stack\u0026create:copper_backtank"},
+  {"type":"recipe","value":"minecraft:crafting#sophisticatedbackpacks:backpack#item_stack\u0026sophisticatedbackpacks:backpack:{clothColor:13394234,borderColor:6434330}"},
+  {"type":"recipe","value":"minecraft:crafting#apotheosis:salvaging_table#item_stack\u0026apotheosis:salvaging_table"},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecraft:oak_log\"}"},
+  {"type":"recipe","value":"minecraft:crafting#create_enchantment_industry:crafting/disenchanter#item_stack\u0026create_enchantment_industry:disenchanter"},
+  {"type":"recipe","value":"minecraft:crafting#simpleradio:copper_wire#item_stack\u0026simpleradio:copper_wire"},
+  {"type":"recipe","value":"minecraft:crafting#simpleradio:speaker_module#item_stack\u0026simpleradio:speaker_module"},
+  {"type":"recipe","value":"minecraft:crafting#simpleradio:transmitting_module#item_stack\u0026simpleradio:transmitting_module"},
+  {"type":"recipe","value":"minecraft:crafting#simpleradio:listener_module#item_stack\u0026simpleradio:listener_module"},
+  {"type":"recipe","value":"minecraft:crafting#create:crafting/kinetics/fluid_pipe_vertical#item_stack\u0026create:fluid_pipe"},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecraft:lapis_lazuli\"}"},
+  {"type":"recipe","value":"minecraft:crafting#simpleradio:transceiver#item_stack\u0026simpleradio:transceiver"},
+  {"type":"recipe","value":"minecraft:crafting#simpleradio:receiver#item_stack\u0026simpleradio:receiver"}
+]

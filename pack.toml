@@ -1,0 +1,13 @@
+name = "Workshop SMP"
+author = "Workshop SMP"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "ee551a5b67d1bea0274c7865065b28afa93918de507f7c577366468acf5dffee"
+
+[versions]
+forge = "47.4.28"
+minecraft = "1.20.1"
