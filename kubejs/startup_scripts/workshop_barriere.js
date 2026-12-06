@@ -9,6 +9,8 @@
 //  - 4 dessins (propriete "variante"), tire au hasard a chaque pose (pas selon les coordonnees).
 //  - barriere_prairie_dalle : pareil, mais posee sur une demi-dalle d'herbe (cloture de 0,5 a 1,25).
 // Les blocs poses avant les faces se chargent avec les 4 faces allumees (valeur par defaut).
+// Clotures toujours en pleine lumiere (forge_data block_light/sky_light 15, shade false dans les modeles) :
+// avec la collision d'un bloc plein, Minecraft prend la lumiere du voisin, noire contre un bloc plein.
 
 const BarriereIntegerProperty = Java.loadClass('net.minecraft.world.level.block.state.properties.IntegerProperty')
 const BarriereStateProps = Java.loadClass('net.minecraft.world.level.block.state.properties.BlockStateProperties')
@@ -66,7 +68,7 @@ StartupEvents.registry('block', event => {
   const dalle = barriereSetup(event.create('barriere_prairie_dalle'))
     .grassSoundType()
     .tagBlock('minecraft:mineable/shovel')
-    .color(0, 'grass')
-    .item(item => item.parentModel('kubejs:block/barriere_prairie_dalle_objet').color(0, 0x79C05A))
+    .color(0, 0x79D64B)   // vert fixe = herbe du biome guac:minijeu (grass_color 7984715)
+    .item(item => item.parentModel('kubejs:block/barriere_prairie_dalle_objet').color(0, 0x79D64B))
   dalle.blockstateJson = barriereBlockstate('barriere_prairie_dalle', 'barriere_prairie_dalle_base')
 })
