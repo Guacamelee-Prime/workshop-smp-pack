@@ -3,5 +3,6 @@
   "item.kubejs.netherite_shard": "Netherite Shard",
   "item.kubejs.feather_fluff": "Feather Fluff",
   "block.kubejs.compressed_experience_block": "Compressed Block of Experience",
-  "block.kubejs.barriere_prairie": "Meadow Fence"
+  "block.kubejs.barriere_prairie": "Meadow Fence",
+  "block.kubejs.barriere_prairie_dalle": "Meadow Fence on Slab"
 }

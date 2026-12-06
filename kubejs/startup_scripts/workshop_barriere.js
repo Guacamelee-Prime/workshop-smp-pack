@@ -34,4 +34,30 @@ StartupEvents.registry('block', event => {
       'variante=3': { model: 'kubejs:block/barriere_prairie_3' }
     }
   }
+
+  // Barriere de prairie sur dalle : demi-dalle d'herbe en bas (vert du biome, comme les dalles imitation)
+  // et la meme cloture posee dessus. Le dessin depasse de 1/4 au-dessus du bloc (cloture de 0,5 a 1,25) ;
+  // la collision reste celle d'un bloc, le bloc barriere pose au-dessus bloque le reste.
+  const dalle = event.create('barriere_prairie_dalle')
+    .property(BARRIERE_VARIANTE)
+    .defaultState(state => state.set(BARRIERE_VARIANTE, 0))
+    .placementState(state => state.set(BARRIERE_VARIANTE, Math.floor(Math.random() * 4)))
+    .defaultCutout()
+    .transparent(true)
+    .opaque(false)
+    .grassSoundType()
+    .hardness(0.8)
+    .resistance(3)
+    .requiresTool(false)
+    .tagBlock('minecraft:mineable/shovel')
+    .color(0, 'grass')
+    .item(item => item.color(0, 0x79C05A))
+  dalle.blockstateJson = {
+    variants: {
+      'variante=0': { model: 'kubejs:block/barriere_prairie_dalle_0' },
+      'variante=1': { model: 'kubejs:block/barriere_prairie_dalle_1' },
+      'variante=2': { model: 'kubejs:block/barriere_prairie_dalle_2' },
+      'variante=3': { model: 'kubejs:block/barriere_prairie_dalle_3' }
+    }
+  }
 })

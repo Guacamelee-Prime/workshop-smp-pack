@@ -1,0 +1,1 @@
+{ "variants": { "variante=0": { "model": "kubejs:block/barriere_prairie_dalle_0" }, "variante=1": { "model": "kubejs:block/barriere_prairie_dalle_1" }, "variante=2": { "model": "kubejs:block/barriere_prairie_dalle_2" }, "variante=3": { "model": "kubejs:block/barriere_prairie_dalle_3" } } }
