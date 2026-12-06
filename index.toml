@@ -3545,12 +3545,52 @@ file = "defaultconfigs/ftbquests/client-config.snbt"
 hash = "4ce84f0da35036f810959086ea1043062993bf34ae704fc9cd4f1a67810090a6"
 
 [[files]]
+file = "kubejs/assets/kubejs/blockstates/barriere_prairie.json"
+hash = "06381754e5f130b27ddd312ec607503595879675d12a90fabecf11a03ecf2ad5"
+
+[[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "d5a00d88da5c1c8e335e58b49b369eec7077a5cc227c8bf01295d7b283596494"
+hash = "b68459a291284503c7a1ef781fc528bfe77c26a1be4188d0d29e738e0975ee36"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/fr_fr.json"
-hash = "96db1ebbd0196695dceb4ac43ab24ab09e2a04820632c11acb62bda8d2c667dc"
+hash = "52d7b8b9e157b43e2f1a6dc05c28a18337dc0ca92eab6da60f77ce7ec7b5f4b5"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/barriere_prairie_0.json"
+hash = "af792bf1e1d0036b0485657af6d3f3e7d4493e852610f71949e04f23189a62e0"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/barriere_prairie_1.json"
+hash = "fb240ec17575b069708b58aba04323243fd5320ac3b7db416dd7677baabac848"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/barriere_prairie_2.json"
+hash = "acbe0f630547471621841da715742aa64a9e6216a10020f61195a96d57624abb"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/barriere_prairie_3.json"
+hash = "41e63f81b1a877c1dd6a64de9054bb88ec21a323bac70319c129c7efa9c907ac"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/barriere_prairie.json"
+hash = "ea0729b5ef0a20c537f45dc9a5898f813d9826fe5dbe7d2d77aa211d3b65a750"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/barriere_prairie_0.png"
+hash = "3ce7823447eb182ee0ea6573ffcfa61c43b40f4c1133c9d3d7e6fa371dba894b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/barriere_prairie_1.png"
+hash = "c65aaf846d293d106abf26b082cf2f1f2312b2b97142ef1b686d05b88dafd385"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/barriere_prairie_2.png"
+hash = "8d2f863aa89b9ebff6dcdc060ab3f1c48a30243b1a93c515e110f32805572053"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/barriere_prairie_3.png"
+hash = "002b7cf0d9bbf37d8281266a191163346d308e69377cbe36653b49ce1fa3eda5"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/compressed_experience_block.png"
@@ -3591,6 +3631,10 @@ hash = "d67ce949434bd5c62aa06f3c071b30c1d27c92d54bfe226df54e099a5b09ea5d"
 [[files]]
 file = "kubejs/startup_scripts/example.js"
 hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
+
+[[files]]
+file = "kubejs/startup_scripts/workshop_barriere.js"
+hash = "7ecac4aa07a50ae047d735a54034a47432f88bbbadf93a521cabdb1ab0971c54"
 
 [[files]]
 file = "kubejs/startup_scripts/workshop_recyclage.js"

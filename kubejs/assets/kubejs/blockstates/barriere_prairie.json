@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "variante=0": { "model": "kubejs:block/barriere_prairie_0" },
+    "variante=1": { "model": "kubejs:block/barriere_prairie_1" },
+    "variante=2": { "model": "kubejs:block/barriere_prairie_2" },
+    "variante=3": { "model": "kubejs:block/barriere_prairie_3" }
+  }
+}
