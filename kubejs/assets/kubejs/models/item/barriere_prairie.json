@@ -1,4 +1,1 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": { "layer0": "kubejs:block/barriere_prairie_0" }
-}
+{ "parent": "kubejs:block/barriere_prairie_objet" }

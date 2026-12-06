@@ -1,1 +1,19 @@
-{ "variants": { "variante=0": { "model": "kubejs:block/barriere_prairie_dalle_0" }, "variante=1": { "model": "kubejs:block/barriere_prairie_dalle_1" }, "variante=2": { "model": "kubejs:block/barriere_prairie_dalle_2" }, "variante=3": { "model": "kubejs:block/barriere_prairie_dalle_3" } } }
+{ "multipart": [
+  { "apply": { "model": "kubejs:block/barriere_prairie_dalle_base" } },
+  { "when": { "variante": "0", "north": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_0", "y": 0 } },
+  { "when": { "variante": "0", "east": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_0", "y": 90 } },
+  { "when": { "variante": "0", "south": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_0", "y": 180 } },
+  { "when": { "variante": "0", "west": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_0", "y": 270 } },
+  { "when": { "variante": "1", "north": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_1", "y": 0 } },
+  { "when": { "variante": "1", "east": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_1", "y": 90 } },
+  { "when": { "variante": "1", "south": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_1", "y": 180 } },
+  { "when": { "variante": "1", "west": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_1", "y": 270 } },
+  { "when": { "variante": "2", "north": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_2", "y": 0 } },
+  { "when": { "variante": "2", "east": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_2", "y": 90 } },
+  { "when": { "variante": "2", "south": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_2", "y": 180 } },
+  { "when": { "variante": "2", "west": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_2", "y": 270 } },
+  { "when": { "variante": "3", "north": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_3", "y": 0 } },
+  { "when": { "variante": "3", "east": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_3", "y": 90 } },
+  { "when": { "variante": "3", "south": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_3", "y": 180 } },
+  { "when": { "variante": "3", "west": "true" }, "apply": { "model": "kubejs:block/barriere_prairie_dalle_3", "y": 270 } }
+] }

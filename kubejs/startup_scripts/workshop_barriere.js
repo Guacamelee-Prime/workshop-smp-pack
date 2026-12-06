@@ -1,63 +1,72 @@
-// Workshop SMP - barriere de prairie (course de karts).
+// Workshop SMP - barrieres de prairie (course de karts).
 // Ce fichier et les fichiers kubejs/assets/kubejs/.../barriere_prairie* doivent etre identiques sur le
 // serveur et chez les joueurs (nouveau bloc : sans la mise a jour du pack, on ne peut pas se connecter).
 //  - Bloc entier qui bloque comme une barriere invisible (collision d'un bloc).
-//  - La cloture est dessinee sur les 4 cotes (pas dessus ni dessous), sur les 3/4 du bas, le haut est
-//    transparent. Comme le verre : on ne voit que la face tournee vers soi, et deux barrieres collees
-//    cachent les faces entre elles (une rangee = une seule cloture continue).
-//  - 4 dessins (propriete "variante"), tire au hasard a chaque pose (pas selon les coordonnees) :
-//    casser et reposer peut donner un autre dessin.
+//  - 4 faces (north / south / east / west) allumees ou eteintes une par une : une face allumee affiche
+//    la cloture (3/4 du bas, haut transparent), visible des deux cotes, quels que soient les voisins.
+//    A la pose : seule la face tournee vers le joueur. Un op change les faces au baton (clic droit,
+//    server_scripts/workshop_barriere.js).
+//  - 4 dessins (propriete "variante"), tire au hasard a chaque pose (pas selon les coordonnees).
+//  - barriere_prairie_dalle : pareil, mais posee sur une demi-dalle d'herbe (cloture de 0,5 a 1,25).
+// Les blocs poses avant les faces se chargent avec les 4 faces allumees (valeur par defaut).
 
 const BarriereIntegerProperty = Java.loadClass('net.minecraft.world.level.block.state.properties.IntegerProperty')
+const BarriereStateProps = Java.loadClass('net.minecraft.world.level.block.state.properties.BlockStateProperties')
 const BARRIERE_VARIANTE = BarriereIntegerProperty.create('variante', 0, 3)
+const BARRIERE_FACES = {
+  north: BarriereStateProps.NORTH,
+  south: BarriereStateProps.SOUTH,
+  east: BarriereStateProps.EAST,
+  west: BarriereStateProps.WEST
+}
+const BARRIERE_ROT = { north: 0, east: 90, south: 180, west: 270 }
+
+function barriereBlockstate(name, base) {
+  const parts = []
+  if (base) parts.push({ apply: { model: 'kubejs:block/' + base } })
+  for (var v = 0; v < 4; v++) {
+    for (var s in BARRIERE_ROT) {
+      var when = { variante: String(v) }
+      when[s] = 'true'
+      parts.push({ when: when, apply: { model: 'kubejs:block/' + name + '_' + v, y: BARRIERE_ROT[s] } })
+    }
+  }
+  return { multipart: parts }
+}
+
+function barriereSetup(builder) {
+  builder.property(BARRIERE_VARIANTE)
+  for (var s in BARRIERE_FACES) builder.property(BARRIERE_FACES[s])
+  return builder
+    .defaultState(state => {
+      state.set(BARRIERE_VARIANTE, 0)
+      for (var s in BARRIERE_FACES) state.set(BARRIERE_FACES[s], true)
+    })
+    .placementState(state => {
+      state.set(BARRIERE_VARIANTE, Math.floor(Math.random() * 4))
+      // Face tournee vers le joueur = l'oppose de la direction ou il regarde.
+      var toward = String(state.getHorizontalDirection().getOpposite().getName())
+      for (var s in BARRIERE_FACES) state.set(BARRIERE_FACES[s], s == toward)
+    })
+    .defaultCutout()
+    .transparent(true)
+    .opaque(false)
+    .hardness(0.8)
+    .resistance(3)
+    .requiresTool(false)
+}
 
 StartupEvents.registry('block', event => {
-  const barriere = event.create('barriere_prairie')
-    .property(BARRIERE_VARIANTE)
-    .defaultState(state => state.set(BARRIERE_VARIANTE, 0))
-    .placementState(state => state.set(BARRIERE_VARIANTE, Math.floor(Math.random() * 4)))
-    .defaultCutout()
-    .transparent(true)
-    .opaque(false)
+  const barriere = barriereSetup(event.create('barriere_prairie'))
     .woodSoundType()
-    .hardness(0.8)
-    .resistance(3)
-    .requiresTool(false)
     .tagBlock('minecraft:mineable/axe')
-    .item(item => item.texture('kubejs:block/barriere_prairie_0'))
-  // Un modele par dessin (fichiers kubejs/assets/kubejs/models/block/barriere_prairie_0..3.json).
-  barriere.blockstateJson = {
-    variants: {
-      'variante=0': { model: 'kubejs:block/barriere_prairie_0' },
-      'variante=1': { model: 'kubejs:block/barriere_prairie_1' },
-      'variante=2': { model: 'kubejs:block/barriere_prairie_2' },
-      'variante=3': { model: 'kubejs:block/barriere_prairie_3' }
-    }
-  }
+    .item(item => item.parentModel('kubejs:block/barriere_prairie_objet'))
+  barriere.blockstateJson = barriereBlockstate('barriere_prairie', null)
 
-  // Barriere de prairie sur dalle : demi-dalle d'herbe en bas (vert du biome, comme les dalles imitation)
-  // et la meme cloture posee dessus. Le dessin depasse de 1/4 au-dessus du bloc (cloture de 0,5 a 1,25) ;
-  // la collision reste celle d'un bloc, le bloc barriere pose au-dessus bloque le reste.
-  const dalle = event.create('barriere_prairie_dalle')
-    .property(BARRIERE_VARIANTE)
-    .defaultState(state => state.set(BARRIERE_VARIANTE, 0))
-    .placementState(state => state.set(BARRIERE_VARIANTE, Math.floor(Math.random() * 4)))
-    .defaultCutout()
-    .transparent(true)
-    .opaque(false)
+  const dalle = barriereSetup(event.create('barriere_prairie_dalle'))
     .grassSoundType()
-    .hardness(0.8)
-    .resistance(3)
-    .requiresTool(false)
     .tagBlock('minecraft:mineable/shovel')
     .color(0, 'grass')
-    .item(item => item.color(0, 0x79C05A))
-  dalle.blockstateJson = {
-    variants: {
-      'variante=0': { model: 'kubejs:block/barriere_prairie_dalle_0' },
-      'variante=1': { model: 'kubejs:block/barriere_prairie_dalle_1' },
-      'variante=2': { model: 'kubejs:block/barriere_prairie_dalle_2' },
-      'variante=3': { model: 'kubejs:block/barriere_prairie_dalle_3' }
-    }
-  }
+    .item(item => item.parentModel('kubejs:block/barriere_prairie_dalle_objet').color(0, 0x79C05A))
+  dalle.blockstateJson = barriereBlockstate('barriere_prairie_dalle', 'barriere_prairie_dalle_base')
 })

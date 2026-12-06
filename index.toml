@@ -3546,11 +3546,11 @@ hash = "4ce84f0da35036f810959086ea1043062993bf34ae704fc9cd4f1a67810090a6"
 
 [[files]]
 file = "kubejs/assets/kubejs/blockstates/barriere_prairie.json"
-hash = "06381754e5f130b27ddd312ec607503595879675d12a90fabecf11a03ecf2ad5"
+hash = "619522fc16a78c7e0262ddca37f521c4a8b52fbada79d94b38bd053caea4967e"
 
 [[files]]
 file = "kubejs/assets/kubejs/blockstates/barriere_prairie_dalle.json"
-hash = "dc7496c18d20cbf6ee4211ddff661852d0c2cb60984ac14e3d22d2f7b0d5d407"
+hash = "6e79d2a0916268de59b6e11a298550fff0dd244a04c6f31b899ad881523fb3c8"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
@@ -3562,43 +3562,55 @@ hash = "f5106e18eb382c960aef6d0af6b83407fc1dc99a7b16a9569f99dc0c4babf88f"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_0.json"
-hash = "af792bf1e1d0036b0485657af6d3f3e7d4493e852610f71949e04f23189a62e0"
+hash = "4f9b6d79e8c383618a8752c0369aab2c7af6adf0486238ebe422ec41e1fc48e9"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_1.json"
-hash = "fb240ec17575b069708b58aba04323243fd5320ac3b7db416dd7677baabac848"
+hash = "475a9934835ac91a7e4f45814ca293a9985b44f1dda76e53e3de9ffecf1b057c"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_2.json"
-hash = "acbe0f630547471621841da715742aa64a9e6216a10020f61195a96d57624abb"
+hash = "14f95d9fdc67a07bfc1fb029a2a37ad9b651f1ebb521fddbe020234a07b1bf3c"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_3.json"
-hash = "41e63f81b1a877c1dd6a64de9054bb88ec21a323bac70319c129c7efa9c907ac"
+hash = "7acf1feb5306ca410da477428cb9f14c83ee05f8931565dc18096f05f4575adc"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_dalle_0.json"
-hash = "27e07da0443501fd4be4bda378f1a4ffcda2d138af74daccd49a2f0e8616d7f1"
+hash = "2c493f83fa2b98ed130d7b33a21498f40b98cb5df96021acefd2b4651fd75b28"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_dalle_1.json"
-hash = "cb75b08aa1216152aeff792211f36ad6cf5097ee450c356d7321fdcd2d678bc1"
+hash = "28958827499b09e692e24a223b26510cc790d8d7fee64a4284e34757a4ec49fb"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_dalle_2.json"
-hash = "d7df4e56fd614307adfd73eeb21520a75dc9ddfe8d2c0ae36cc48815a23a26ac"
+hash = "e056ba4002c76cd0afd7df468d5de9360c03ecb5ee4388ad71f6ec9875110822"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_dalle_3.json"
-hash = "a2964fc06720ae7ba69b76f024515c4145b09da4821fe72940027cddddcb13cf"
+hash = "a661e477cb2cf4b681c7ede6387bce8073dfbeb065ebd446f2db9187eb4f08f4"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/barriere_prairie_dalle_base.json"
+hash = "ed37d7c7f711dd62394a74df54821f2557305d7c4d5084dde2cf9b2d8a86c7cb"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/barriere_prairie_dalle_objet.json"
+hash = "5e25b2aac6da78abd9708ad14d4f7d1f1b0b135e21b90a126c9b5a47c44c9782"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/barriere_prairie_objet.json"
+hash = "1aff95dc21eb1a6e417a8dbd8013e1eb58ac378f95cf38c8346b124ba45f9521"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/barriere_prairie.json"
-hash = "ea0729b5ef0a20c537f45dc9a5898f813d9826fe5dbe7d2d77aa211d3b65a750"
+hash = "25ae578cb24b8690a9fd8b8b7bb15335bef098b96602aa7a08fbd3c5eb067a9e"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/barriere_prairie_dalle.json"
-hash = "045d620fc69ab1eb6f76e571c80c77b98da42287b3d772176636e0a97e0cf262"
+hash = "09892c4f0e4ed641f40e6ce464a9a17f824613a224f795236cb502d69b9614bb"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/barriere_prairie_0.png"
@@ -3658,7 +3670,7 @@ hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
 
 [[files]]
 file = "kubejs/startup_scripts/workshop_barriere.js"
-hash = "eedeaf3297a14843006a6b8c2e42ec59470b19d23ae4c3b16e1abc8a63127669"
+hash = "ccc9dcfe25c9f812a33cf100682092d3344aab25776c786c2cae499975a2dd17"
 
 [[files]]
 file = "kubejs/startup_scripts/workshop_recyclage.js"
