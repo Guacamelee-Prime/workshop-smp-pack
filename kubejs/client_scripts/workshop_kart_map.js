@@ -27,11 +27,21 @@ var kmTick = 0
 
 function kmArgb(rgb) { return (0xFF << 24) | rgb }
 
+var kmDimError = false
+
+// KubeJS expose level.dimension comme propriete (ResourceLocation "guac:kart"), pas comme methode.
 function kmCurrentDim() {
   try {
     if (Client.level == null || Client.player == null) return ''
-    return String(Client.level.dimension().location())
-  } catch (e) { return '' }
+    var d = Client.level.dimension
+    if (typeof d == 'function') d = Client.level.dimension().location()
+    var s = String(d)
+    var m = s.match(/\/\s*([a-z0-9_.-]+:[a-z0-9_.\/-]+)\]/)   // au cas ou : "ResourceKey[minecraft:dimension / guac:kart]"
+    return m ? m[1] : s
+  } catch (e) {
+    if (!kmDimError) { kmDimError = true; console.warn('[kart_map] dimension illisible : ' + e) }
+    return ''
+  }
 }
 
 function kmFtb() {
@@ -82,6 +92,7 @@ ClientEvents.tick(event => {
   var inKart = kmCurrentDim() == KM_DIM
   if (inKart != kmInKart) {
     kmInKart = inKart
+    console.info('[kart_map] ' + (inKart ? 'entree dans' : 'sortie de') + ' ' + KM_DIM)
     kmPlayers = {}
   }
   kmSetFtbHidden(inKart)
