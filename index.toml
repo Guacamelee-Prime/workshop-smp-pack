@@ -3637,6 +3637,10 @@ file = "kubejs/assets/kubejs/textures/block/example_block.png"
 hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/gui/kart_map.png"
+hash = "1e03e0530b5caa60b69a81a13d3d69021bae587548066174af8886128c7d74ec"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/diamond_shard.png"
 hash = "7a56171f3ac2e49707ffb7838819d03761cc8a8cc926e4bb1fdefd459351c853"
 
@@ -3655,6 +3659,10 @@ hash = "46f188f4dee776148b594b3e4503fae1cd663dd9d32872419268cf8c31b3946b"
 [[files]]
 file = "kubejs/client_scripts/example.js"
 hash = "152019ed6e0410a82805a95ea10f1ad1a17beaf2b50864d89b8fa9d172129ac7"
+
+[[files]]
+file = "kubejs/client_scripts/workshop_kart_map.js"
+hash = "9659ce74d0144f5036c456f0ff7384a126eb14e879c779f2d1ba45ac2dbdf04f"
 
 [[files]]
 file = "kubejs/config/client.properties"
