@@ -1,5 +1,5 @@
 // Workshop SMP - carte du circuit facon Mario Kart dans le monde kart (guac:kart).
-// - Dessine kubejs:textures/gui/kart_map.png a droite de l'ecran (place et taille de Mario Kart Wii :
+// - Pendant la course seulement (depart 3-2-1 compris) : dessine kubejs:textures/gui/kart_map.png a droite de l'ecran (place et taille de Mario Kart Wii :
 //   ~42 % de la hauteur, un peu sous le milieu) avec un point par joueur a la couleur de son kart.
 // - Positions des autres joueurs : envoyees par le serveur (server_scripts/kart_course.js, canal guac_kart_map).
 // - Cache la minimap FTB Chunks tant qu'on est dans le monde kart, la remet en sortant.
@@ -24,6 +24,9 @@ var kmInKart = false
 var kmFtbHidden = false
 var kmFtbValue = null
 var kmTick = 0
+var kmRace = false      // course en cours (envoye par le serveur) : la carte ne s'affiche que la
+var kmClock = 0         // ticks client
+var kmLastData = -1000  // tick client du dernier envoi du serveur
 
 function kmArgb(rgb) { return (0xFF << 24) | rgb }
 
@@ -68,6 +71,8 @@ function kmSetFtbHidden(hide) {
 NetworkEvents.dataReceived('guac_kart_map', event => {
   var msg = String(event.data.getString('p'))
   kmTick++
+  kmRace = event.data.getInt('r') == 1
+  kmLastData = kmClock
   if (msg.length > 0) {
     var rows = msg.split(';')
     for (var i = 0; i < rows.length; i++) {
@@ -89,6 +94,7 @@ NetworkEvents.dataReceived('guac_kart_map', event => {
 })
 
 ClientEvents.tick(event => {
+  kmClock++
   var inKart = kmCurrentDim() == KM_DIM
   if (inKart != kmInKart) {
     kmInKart = inKart
@@ -112,6 +118,7 @@ function kmDot(event, sx, sy, size, rgb, outline) {
 
 ClientEvents.paintScreen(event => {
   if (event.inventory || !kmInKart) return
+  if (!kmRace || kmClock - kmLastData > 40) return   // seulement pendant la course
   if (Client.options.hideGui) return
   var H = event.height
   var h = H * 0.42

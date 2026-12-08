@@ -3662,7 +3662,7 @@ hash = "152019ed6e0410a82805a95ea10f1ad1a17beaf2b50864d89b8fa9d172129ac7"
 
 [[files]]
 file = "kubejs/client_scripts/workshop_kart_map.js"
-hash = "28c76e8b51e76175ed44a406bad8a4e3ec5097a156db94d42c581fcdacac1d1d"
+hash = "cb9072dd2ce10fbd61a89df8b545eb56ff9b82d191bdb47001110bd8374b343f"
 
 [[files]]
 file = "kubejs/config/client.properties"
