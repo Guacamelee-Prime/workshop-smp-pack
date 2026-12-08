@@ -3562,35 +3562,35 @@ hash = "f5106e18eb382c960aef6d0af6b83407fc1dc99a7b16a9569f99dc0c4babf88f"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_0.json"
-hash = "66bddd8e2aee2a74eafb690a19b89c522e5676b8de52bd1223305dec2166e48d"
+hash = "4c6d7c9e554bfa33a52686ad24933d6c046257a8f6180d6f6d7abfc94185f86d"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_1.json"
-hash = "695fa56d62624e661378ced630bebe0d95d14a738d915dfe63bfe53612f0c205"
+hash = "b78af489142a737c00a80d00fac76f0a802cb9bbe78b6b2a4624e0e52c55e9b5"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_2.json"
-hash = "470b78da2caf189f002539489216e06fafeb586f78e2885119c95bd640b8f112"
+hash = "80c29ec30c46ff524d6c5469fb1de4e51a30582c867fb10161fcf65151b02783"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_3.json"
-hash = "20f1662a968edea1e40a5dd35b12e6cfab121b6e12a7e1220fc472544e96d362"
+hash = "f0aece2d2df901756dacdcfab82bb9173c3db9dd83d5983b69fd4c4040077373"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_dalle_0.json"
-hash = "a23d8f23732bcfe1444f816e75224892955ec398818d93e33020738317a44035"
+hash = "9c3508be6839b01cc383956bf16291b27ee8b1d0020e1d83a44248465190bcee"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_dalle_1.json"
-hash = "706b489af1c5f955505cdedeafd38a91f7b27c7b16636a620c8f33e6ee75ddf6"
+hash = "7532dc9f93ae74a51559bc1b06417b948f01a74986dd853dc20e373570387d9b"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_dalle_2.json"
-hash = "5c1503c9804a8bb57691ca935cf18955e9f239021f22452b746679f970f6de02"
+hash = "3b7c0c5fc56af7ddf6a31f6f0b530d5e850eab14c14c5c0fc5a5aa133aa958c2"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_dalle_3.json"
-hash = "3a5764167986af85653ef4e47147d8c309cd708b7a51b9e928c8b013af3d1069"
+hash = "391b32e30b81526735e89e10ae0d70bfd5cb5f3dcf073b43efc9df3ffb44a10f"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/barriere_prairie_dalle_base.json"
@@ -3670,7 +3670,7 @@ hash = "395c96d3ddd178821db851f387e91560e606ea752177f66d2016f12bd0542b8f"
 
 [[files]]
 file = "kubejs/startup_scripts/workshop_barriere.js"
-hash = "cded3a50f5a1fcef514ad09e5b5d0627a60d9fe3d11fae5278ddef65b3ed96f4"
+hash = "07220d09b7f869a34c5a1377a27f1b11db8f274d11f6436ebdb659ad4133d050"
 
 [[files]]
 file = "kubejs/startup_scripts/workshop_recyclage.js"

@@ -9,8 +9,8 @@
 //  - 4 dessins (propriete "variante"), tire au hasard a chaque pose (pas selon les coordonnees).
 //  - barriere_prairie_dalle : pareil, mais posee sur une demi-dalle d'herbe (cloture de 0,5 a 1,25).
 // Les blocs poses avant les faces se chargent avec les 4 faces allumees (valeur par defaut).
-// Clotures toujours en pleine lumiere (forge_data block_light/sky_light 15, shade false dans les modeles) :
-// avec la collision d'un bloc plein, Minecraft prend la lumiere du voisin, noire contre un bloc plein.
+// Clotures jamais noires : forge_data sky_light 13 = lumiere minimale (ombrage normal, pas de lueur la nuit).
+// Avec la collision d'un bloc plein, Minecraft prend la lumiere du voisin, noire contre un bloc plein.
 
 const BarriereIntegerProperty = Java.loadClass('net.minecraft.world.level.block.state.properties.IntegerProperty')
 const BarriereStateProps = Java.loadClass('net.minecraft.world.level.block.state.properties.BlockStateProperties')
