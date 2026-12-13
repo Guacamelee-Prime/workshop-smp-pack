@@ -3661,8 +3661,12 @@ file = "kubejs/client_scripts/example.js"
 hash = "152019ed6e0410a82805a95ea10f1ad1a17beaf2b50864d89b8fa9d172129ac7"
 
 [[files]]
+file = "kubejs/client_scripts/workshop_amongus.js"
+hash = "166eeb8adebe54304437fb168703a1e43c232a80cb37b6e9b7c5228f7d50d98b"
+
+[[files]]
 file = "kubejs/client_scripts/workshop_kart_map.js"
-hash = "cb9072dd2ce10fbd61a89df8b545eb56ff9b82d191bdb47001110bd8374b343f"
+hash = "f4a3d7193ac44ef90c8f0a5723043b191a8206c75a230d5dda82a8426513ac09"
 
 [[files]]
 file = "kubejs/config/client.properties"

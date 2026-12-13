@@ -2,7 +2,7 @@
 // - Pendant la course seulement (depart 3-2-1 compris) : dessine kubejs:textures/gui/kart_map.png a droite de l'ecran (place et taille de Mario Kart Wii :
 //   ~42 % de la hauteur, un peu sous le milieu) avec un point par joueur a la couleur de son kart.
 // - Positions des autres joueurs : envoyees par le serveur (server_scripts/kart_course.js, canal guac_kart_map).
-// - Cache la minimap FTB Chunks tant qu'on est dans le monde kart, la remet en sortant.
+// - Cache la minimap FTB Chunks tant qu'on est dans le monde kart ou Among Us (guac:amongus), la remet en sortant.
 
 var KM_DIM = 'guac:kart'
 var KM_TEX = 'kubejs:textures/gui/kart_map.png'
@@ -101,7 +101,8 @@ ClientEvents.tick(event => {
     console.info('[kart_map] ' + (inKart ? 'entree dans' : 'sortie de') + ' ' + KM_DIM)
     kmPlayers = {}
   }
-  kmSetFtbHidden(inKart)
+  // Minimap cachee aussi dans le monde Among Us (pour tout le monde, partie en cours ou non).
+  kmSetFtbHidden(inKart || kmCurrentDim() == 'guac:amongus')
 })
 
 ClientEvents.loggedOut(event => {
